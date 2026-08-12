@@ -31,6 +31,7 @@ export default [
   {
     files: ['**/*.js', '**/*.mjs'],
     rules: {
+      semi: ['error', 'always'],
       curly: 'error',
       quotes: ['error', 'single'],
       'no-unused-vars': ['error', {

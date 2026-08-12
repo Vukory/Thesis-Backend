@@ -43,12 +43,12 @@ export function getConfig() {
       return {
         ...shared,
         baseUrl: 'https://survey.vukory.art',
-      }
+      };
     case 'development':
       return {
         ...shared,
         baseUrl: 'http://localhost:8080',
-      }
+      };
     default:
       throw Error('NODE_ENV must be one of: "production", "development"');
   }

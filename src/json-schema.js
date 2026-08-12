@@ -36,7 +36,7 @@ export function multipleChoiceSchema(options, other) {
       enum: other ? [...options, 'other'] : options,
     },
     nullable: true
-  }
+  };
 }
 
 /**
@@ -48,5 +48,5 @@ export function singleChoiceSchema(options) {
     type: 'string',
     enum: options,
     nullable: true
-  }
+  };
 }
