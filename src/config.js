@@ -13,6 +13,7 @@
  * @typedef {object} Config
  * @property {number} port Which port to run the webserver on.
  * @property {string} baseUrl
+ * @property {string[]} corsAllowedOrigins
  * @property {string} secret
  *   Arbitrary string, it can literally be anything, but treat it like a
  *   password. Used by the captcha library to generate unpredictable challenges.
@@ -43,11 +44,16 @@ export function getConfig() {
       return {
         ...shared,
         baseUrl: 'https://survey.vukory.art',
+        corsAllowedOrigins: [
+          'https://survey.vukory.art',
+          'https://pilot.vukory.art'
+        ],
       };
     case 'development':
       return {
         ...shared,
         baseUrl: 'http://localhost:8080',
+        corsAllowedOrigins: ['http://localhost:8080'],
       };
     default:
       throw Error('NODE_ENV must be one of: "production", "development"');

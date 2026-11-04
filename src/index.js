@@ -18,7 +18,7 @@ const app = express();
 app.set('trust proxy', 1);
 app.use(express.urlencoded({ extended: true }));
 app.use(cors({
-  origin: config.baseUrl,
+  origin: config.corsAllowedOrigins,
 }));
 
 const ajv = new Ajv({
